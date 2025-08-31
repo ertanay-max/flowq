@@ -1,0 +1,76 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: flowq-postgres
+    environment:
+      POSTGRES_DB: flowq
+      POSTGRES_USER: flowq_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-flowq_secure_password_123}
+      LC_COLLATE: 'tr_TR.UTF-8'
+      LC_CTYPE: 'tr_TR.UTF-8'
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U flowq_user -d flowq"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: flowq-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+
+  backend:
+    build: ./backend
+    container_name: flowq-backend
+    environment:
+      DATABASE_URL: postgresql://flowq_user:${POSTGRES_PASSWORD:-flowq_secure_password_123}@postgres:5432/flowq
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: ${JWT_SECRET:-flowq_super_secure_jwt_secret_key_with_proper_length_2025}
+      API_BASE_URL: ${API_BASE_URL:-http://10.12.15.4:8098}
+      API_USERNAME: ${API_USERNAME:-apiuser_local}
+      API_PASSWORD: ${API_PASSWORD:-x6TZluUgNl3zlMyt}
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 3001
+    ports:
+      - "3001:3001"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  frontend:
+    build: ./frontend
+    container_name: flowq-frontend
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:3001}
+      NEXT_PUBLIC_APP_NAME: ${NEXT_PUBLIC_APP_NAME:-FlowQ}
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  redis_data:

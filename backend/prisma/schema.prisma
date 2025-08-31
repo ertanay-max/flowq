@@ -1,0 +1,212 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  firstName String?  @map("first_name")
+  lastName  String?  @map("last_name")
+  role      Role     @default(USER)
+  isActive  Boolean  @default(true) @map("is_active")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  sessions  Session[]
+
+  @@map("users")
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String   @map("user_id")
+  user      User     @relation(fields: [userId], references: [id])
+  expiresAt DateTime @map("expires_at")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("sessions")
+  @@index([userId])
+  @@index([token])
+}
+
+enum Role {
+  ADMIN
+  MANAGER
+  USER
+}
+
+model Inventory {
+  id         String   @id @default(cuid())
+  stockCode  String   @unique @map("stock_code")
+  stockName  String   @map("stock_name")
+  unit       String?
+  quantity   Float    @default(0)
+  price      Float    @default(0)
+  vatRate    Float    @default(0) @map("vat_rate")
+  barcode    String?
+  category   String?
+  supplier   String?
+  externalId String?  @map("external_id") // For tracking external API records
+  syncedAt   DateTime? @map("synced_at") // Last sync timestamp
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  saleItems     SaleItem[]
+  purchaseItems PurchaseItem[]
+
+  @@map("inventory")
+  @@index([stockCode])
+  @@index([category])
+  @@index([supplier])
+  @@index([barcode])
+  @@index([stockName])
+  @@index([quantity])
+  @@index([price])
+  @@index([createdAt])
+  @@index([updatedAt])
+  @@index([externalId])
+  @@index([syncedAt])
+}
+
+model Sale {
+  id              String   @id @default(cuid())
+  saleNumber      String   @unique @map("sale_number")
+  customerName    String   @map("customer_name")
+  customerEmail   String?  @map("customer_email")
+  customerPhone   String?  @map("customer_phone")
+  saleDate        DateTime @map("sale_date")
+  totalAmount     Float    @default(0) @map("total_amount")
+  vatAmount       Float    @default(0) @map("vat_amount")
+  discountAmount  Float    @default(0) @map("discount_amount")
+  status          SaleStatus @default(COMPLETED)
+  paymentMethod   String?  @map("payment_method")
+  notes           String?
+  externalId      String?  @unique @map("external_id") // For tracking external API records
+  syncedAt        DateTime? @map("synced_at") // Last sync timestamp
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  saleItems SaleItem[]
+
+  @@map("sales")
+  @@index([saleNumber])
+  @@index([customerName])
+  @@index([saleDate])
+  @@index([status])
+  @@index([createdAt])
+  @@index([externalId])
+  @@index([syncedAt])
+}
+
+model SaleItem {
+  id          String   @id @default(cuid())
+  saleId      String   @map("sale_id")
+  inventoryId String   @map("inventory_id")
+  quantity    Float
+  unitPrice   Float    @map("unit_price")
+  vatRate     Float    @default(0) @map("vat_rate")
+  totalAmount Float    @map("total_amount")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  // Relations
+  sale      Sale      @relation(fields: [saleId], references: [id], onDelete: Cascade)
+  inventory Inventory @relation(fields: [inventoryId], references: [id])
+
+  @@map("sale_items")
+  @@index([saleId])
+  @@index([inventoryId])
+}
+
+model Purchase {
+  id                String   @id @default(cuid())
+  purchaseNumber    String   @unique @map("purchase_number")
+  supplierName      String   @map("supplier_name")
+  supplierEmail     String?  @map("supplier_email")
+  supplierPhone     String?  @map("supplier_phone")
+  purchaseDate      DateTime @map("purchase_date")
+  totalAmount       Float    @default(0) @map("total_amount")
+  vatAmount         Float    @default(0) @map("vat_amount")
+  discountAmount    Float    @default(0) @map("discount_amount")
+  status            PurchaseStatus @default(RECEIVED)
+  paymentMethod     String?  @map("payment_method")
+  notes             String?
+  externalId        String?  @unique @map("external_id") // For tracking external API records
+  syncedAt          DateTime? @map("synced_at") // Last sync timestamp
+  createdAt         DateTime @default(now()) @map("created_at")
+  updatedAt         DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  purchaseItems PurchaseItem[]
+
+  @@map("purchases")
+  @@index([purchaseNumber])
+  @@index([supplierName])
+  @@index([purchaseDate])
+  @@index([status])
+  @@index([createdAt])
+  @@index([externalId])
+  @@index([syncedAt])
+}
+
+model PurchaseItem {
+  id          String   @id @default(cuid())
+  purchaseId  String   @map("purchase_id")
+  inventoryId String   @map("inventory_id")
+  quantity    Float
+  unitPrice   Float    @map("unit_price")
+  vatRate     Float    @default(0) @map("vat_rate")
+  totalAmount Float    @map("total_amount")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  // Relations
+  purchase  Purchase  @relation(fields: [purchaseId], references: [id], onDelete: Cascade)
+  inventory Inventory @relation(fields: [inventoryId], references: [id])
+
+  @@map("purchase_items")
+  @@index([purchaseId])
+  @@index([inventoryId])
+}
+
+enum SaleStatus {
+  PENDING
+  COMPLETED
+  CANCELLED
+  REFUNDED
+}
+
+enum PurchaseStatus {
+  ORDERED
+  RECEIVED
+  CANCELLED
+  RETURNED
+}
+
+model SyncLog {
+  id              String   @id @default(cuid())
+  syncType        String   // 'sales', 'purchases', 'inventory'
+  recordsCreated  Int      @default(0)
+  recordsUpdated  Int      @default(0)
+  recordsFailed   Int      @default(0)
+  status          String   // 'running', 'completed', 'failed'
+  error           String?
+  startedAt       DateTime
+  completedAt     DateTime?
+  lastSyncDate    DateTime? // The date from which we synced (for differential sync)
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  @@map("sync_logs")
+  @@index([syncType])
+  @@index([status])
+  @@index([startedAt])
+}

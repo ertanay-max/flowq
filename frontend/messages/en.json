@@ -1,0 +1,16 @@
+{
+  "dashboard": {
+    "title": "Dashboard",
+    "refresh": "Refresh"
+  },
+  "stats": {
+    "totalInventory": "Total Inventory",
+    "totalValue": "Total Value",
+    "lowStockAlerts": "Low Stock Alerts",
+    "categories": "Categories"
+  },
+  "chart": {
+    "inventoryTrend": "Inventory Trend",
+    "categoryBreakdown": "Category Breakdown"
+  }
+}

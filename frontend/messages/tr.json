@@ -1,0 +1,39 @@
+{
+  "dashboard": {
+    "title": "Kontrol Paneli",
+    "refresh": "Yenile"
+  },
+  "stats": {
+    "totalInventory": "Toplam Envanter",
+    "totalValue": "Toplam Değer",
+    "lowStockAlerts": "Düşük Stok Uyarıları",
+    "categories": "Kategoriler"
+  },
+  "chart": {
+    "inventoryTrend": "Envanter Trendi",
+    "categoryBreakdown": "Kategori Dağılımı"
+  },
+  "inventory": {
+    "title": "Envanter Yönetimi",
+    "loading": "Envanter yükleniyor...",
+    "sync": "Senkronize Et",
+    "syncing": "Senkronize ediliyor...",
+    "searchPlaceholder": "Ürün kodu, adı, barkod, kategori veya tedarikçi ile ara...",
+    "allCategories": "Tüm Kategoriler",
+    "stockCode": "Stok Kodu",
+    "productName": "Ürün Adı",
+    "quantity": "Miktar",
+    "price": "Fiyat",
+    "category": "Kategori",
+    "actions": "İşlemler",
+    "uncategorized": "Kategorisiz",
+    "viewDetails": "Detayları Görüntüle",
+    "edit": "Düzenle",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "barcode": "Barkod",
+    "vat": "KDV",
+    "totalItems": "Toplam {count} ürün",
+    "filteredItems": "Toplam {filtered} ürün ({total} toplam)"
+  }
+}
