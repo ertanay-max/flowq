@@ -39,23 +39,23 @@ export default function TablolerPage() {
   const tabs = [
     {
       key: 'inventory' as const,
-      name: 'Envanter',
+      name: 'Stok',
       icon: Package,
-      endpoint: '/api/v1/inventory',
+      endpoint: '/api/v1/raw-data/inventory', // Use raw data endpoint
       color: 'text-blue-600'
     },
     {
       key: 'sales' as const,
       name: 'Satışlar',
       icon: ShoppingCart,
-      endpoint: '/api/v1/sales',
+      endpoint: '/api/v1/raw-data/sales', // Use raw data endpoint
       color: 'text-green-600'
     },
     {
       key: 'purchases' as const,
       name: 'Alışlar',
       icon: FileText,
-      endpoint: '/api/v1/purchases',
+      endpoint: '/api/v1/raw-data/purchases', // Use raw data endpoint
       color: 'text-orange-600'
     }
   ];
@@ -150,6 +150,78 @@ export default function TablolerPage() {
     link.click();
   };
 
+  // Enhanced Column mappings for raw API data + internal fields  
+  const getColumnMappings = () => {
+    // Internal system fields that need translation
+    const internalFields = {
+      _internal_id: 'Sistem ID',
+      _sync_timestamp: 'Son Senkronizasyon', 
+      _created_at: 'Oluşturulma Tarihi',
+      _updated_at: 'Güncellenme Tarihi',
+      _stock_code: 'Stok Kodu (Sistem)',
+      _stock_name: 'Stok Adı (Sistem)',
+    };
+
+    // Raw API fields are already in Turkish, so no translation needed
+    // Just return internal field mappings, let raw fields show as-is
+    return internalFields;
+  };
+
+  const formatCellValue = (value: any, key: string) => {
+    if (value === null || value === undefined) return '-';
+    
+    // Format dates (createdAt, updatedAt, syncedAt, saleDate, purchaseDate)
+    if (key.includes('Date') || key.includes('At')) {
+      try {
+        return new Date(value).toLocaleDateString('tr-TR', {
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit'
+        });
+      } catch {
+        return value?.toString() || '-';
+      }
+    }
+    
+    // Format monetary amounts (price, totalAmount, vatAmount, discountAmount)
+    if (key.includes('Amount') || key === 'price') {
+      return typeof value === 'number' ? `₺${value.toFixed(2)}` : value?.toString() || '-';
+    }
+    
+    // Format VAT rate as percentage
+    if (key === 'vatRate') {
+      return typeof value === 'number' ? `%${(value * 100).toFixed(1)}` : value?.toString() || '-';
+    }
+
+    // Format quantity with proper decimals
+    if (key === 'quantity') {
+      return typeof value === 'number' ? value.toFixed(2) : value?.toString() || '-';
+    }
+    
+    // Format status with Turkish translation
+    if (key === 'status') {
+      const statusMap: { [key: string]: string } = {
+        'COMPLETED': 'Tamamlandı',
+        'RECEIVED': 'Alındı',
+        'PENDING': 'Bekliyor',
+        'CANCELLED': 'İptal'
+      };
+      return statusMap[value] || value?.toString() || '-';
+    }
+    
+    // Handle arrays/objects
+    if (typeof value === 'object' && value !== null) {
+      if (Array.isArray(value)) {
+        return `${value.length} öğe`;
+      }
+      return JSON.stringify(value);
+    }
+    
+    return value?.toString() || '-';
+  };
+
   const renderTable = () => {
     if (loading) {
       return (
@@ -191,18 +263,29 @@ export default function TablolerPage() {
     }
 
     const headers = Object.keys(data[0]);
-
+    const columnMappings = getColumnMappings();
+    
+    // Debug log to verify all columns are present
+    console.log(`[${activeTab.toUpperCase()}] API Response Columns:`, headers);
+    console.log(`[${activeTab.toUpperCase()}] Column Count:`, headers.length);
+    console.log(`[${activeTab.toUpperCase()}] Column Mappings:`, columnMappings);
+    
+    // Ensure all columns are visible
+    const visibleHeaders = headers.filter(header => header !== null && header !== undefined);
+    
     return (
-      <div className="overflow-x-auto">
-        <table className="min-w-full divide-y divide-gray-200 dark:divide-gray-700">
-          <thead className="bg-gray-50 dark:bg-gray-800">
-            <tr>
-              {headers.map((header, index) => (
+      <div className="overflow-x-auto border rounded-lg">
+        <div className="min-w-max"> {/* Ensure table container is wide enough for all columns */}
+          <table className="w-full divide-y divide-gray-200 dark:divide-gray-700">
+            <thead className="bg-gray-50 dark:bg-gray-800 sticky top-0 z-10">
+              <tr>
+              {visibleHeaders.map((header, index) => (
                 <th
                   key={index}
-                  className="px-6 py-3 text-left text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider"
+                  className="px-3 py-3 text-left text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider min-w-[100px] whitespace-nowrap border-r border-gray-200 dark:border-gray-600"
+                  title={`${columnMappings[header] || header} (${header})`}
                 >
-                  {header}
+                  {columnMappings[header] || header}
                 </th>
               ))}
             </tr>
@@ -210,21 +293,77 @@ export default function TablolerPage() {
           <tbody className="bg-white dark:bg-gray-900 divide-y divide-gray-200 dark:divide-gray-700">
             {data.map((row, rowIndex) => (
               <tr key={rowIndex} className="hover:bg-gray-50 dark:hover:bg-gray-800">
-                {headers.map((header, cellIndex) => (
+                {visibleHeaders.map((header, cellIndex) => (
                   <td
                     key={cellIndex}
-                    className="px-6 py-4 whitespace-nowrap text-sm text-gray-900 dark:text-gray-300"
+                    className="px-3 py-3 text-sm text-gray-900 dark:text-gray-300 min-w-[100px] border-r border-gray-200 dark:border-gray-600"
+                    title={`${header}: ${formatCellValue(row[header], header)}`}
                   >
-                    {typeof row[header] === 'object' && row[header] !== null
-                      ? JSON.stringify(row[header])
-                      : row[header]?.toString() || '-'
-                    }
+                    <div className="truncate max-w-[150px] whitespace-nowrap">
+                      {formatCellValue(row[header], header)}
+                    </div>
                   </td>
                 ))}
               </tr>
             ))}
           </tbody>
-        </table>
+          </table>
+        </div>
+      </div>
+    );
+  };
+
+  // Enhanced navigation component with better Turkish labeling
+  const TableNavigation = ({ 
+    currentPage, 
+    totalPages, 
+    onPrevious, 
+    onNext,
+    totalRecords,
+    pageSize 
+  }: {
+    currentPage: number;
+    totalPages: number;
+    onPrevious: () => void;
+    onNext: () => void;
+    totalRecords: number;
+    pageSize: number;
+  }) => {
+    const startRecord = (currentPage - 1) * pageSize + 1;
+    const endRecord = Math.min(currentPage * pageSize, totalRecords);
+    
+    return (
+      <div className="flex items-center justify-between py-4 px-4 border-t border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800">
+        <div className="flex items-center gap-3">
+          <button
+            onClick={onPrevious}
+            disabled={currentPage === 1}
+            className="inline-flex items-center px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md text-sm font-medium text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+          >
+            <ChevronLeft className="h-4 w-4 mr-1" />
+            Önceki
+          </button>
+          <button
+            onClick={onNext}
+            disabled={currentPage === totalPages}
+            className="inline-flex items-center px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md text-sm font-medium text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+          >
+            Sonraki
+            <ChevronRight className="h-4 w-4 ml-1" />
+          </button>
+        </div>
+        
+        <div className="flex items-center gap-4">
+          <div className="text-sm text-gray-600 dark:text-gray-400">
+            <span className="font-medium">{startRecord}-{endRecord}</span>
+            {' / '}
+            <span className="font-medium">{totalRecords}</span>
+            {' kayıt'}
+          </div>
+          <div className="text-sm text-gray-500 dark:text-gray-500">
+            Sayfa <span className="font-medium">{currentPage}</span>/<span className="font-medium">{totalPages}</span>
+          </div>
+        </div>
       </div>
     );
   };
@@ -241,69 +380,82 @@ export default function TablolerPage() {
     }
 
     return (
-      <div className="flex items-center justify-between border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-4 py-3 sm:px-6">
-        <div className="flex flex-1 justify-between sm:hidden">
-          <button
-            onClick={() => setCurrentPage(Math.max(1, currentPage - 1))}
-            disabled={currentPage === 1}
-            className="relative inline-flex items-center rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:opacity-50"
-          >
-            Önceki
-          </button>
-          <button
-            onClick={() => setCurrentPage(Math.min(meta.totalPages, currentPage + 1))}
-            disabled={currentPage === meta.totalPages}
-            className="relative ml-3 inline-flex items-center rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:opacity-50"
-          >
-            Sonraki
-          </button>
-        </div>
-        <div className="hidden sm:flex sm:flex-1 sm:items-center sm:justify-between">
-          <div>
-            <p className="text-sm text-gray-700 dark:text-gray-300">
-              <span className="font-medium">{((currentPage - 1) * meta.limit) + 1}</span>
-              {' - '}
-              <span className="font-medium">
-                {Math.min(currentPage * meta.limit, meta.total)}
-              </span>
-              {' / '}
-              <span className="font-medium">{meta.total}</span>
-              {' kayıt gösteriliyor'}
-            </p>
+      <>
+        {/* Enhanced Simple Navigation */}
+        <TableNavigation
+          currentPage={currentPage}
+          totalPages={meta.totalPages}
+          onPrevious={() => setCurrentPage(prev => Math.max(1, prev - 1))}
+          onNext={() => setCurrentPage(prev => Math.min(meta.totalPages, prev + 1))}
+          totalRecords={meta.total}
+          pageSize={meta.limit}
+        />
+        
+        {/* Detailed Pagination for larger screens */}
+        <div className="flex items-center justify-between border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-4 py-3 sm:px-6">
+          <div className="flex flex-1 justify-between sm:hidden">
+            <button
+              onClick={() => setCurrentPage(Math.max(1, currentPage - 1))}
+              disabled={currentPage === 1}
+              className="relative inline-flex items-center rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:opacity-50"
+            >
+              Önceki
+            </button>
+            <button
+              onClick={() => setCurrentPage(Math.min(meta.totalPages, currentPage + 1))}
+              disabled={currentPage === meta.totalPages}
+              className="relative ml-3 inline-flex items-center rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:opacity-50"
+            >
+              Sonraki
+            </button>
           </div>
-          <div>
-            <nav className="isolate inline-flex -space-x-px rounded-md shadow-sm" aria-label="Pagination">
-              <button
-                onClick={() => setCurrentPage(Math.max(1, currentPage - 1))}
-                disabled={currentPage === 1}
-                className="relative inline-flex items-center rounded-l-md px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 disabled:opacity-50"
-              >
-                <ChevronLeft className="h-5 w-5" />
-              </button>
-              {pageNumbers.map((page) => (
+          <div className="hidden sm:flex sm:flex-1 sm:items-center sm:justify-between">
+            <div>
+              <p className="text-sm text-gray-700 dark:text-gray-300">
+                <span className="font-medium">{((currentPage - 1) * meta.limit) + 1}</span>
+                {' - '}
+                <span className="font-medium">
+                  {Math.min(currentPage * meta.limit, meta.total)}
+                </span>
+                {' / '}
+                <span className="font-medium">{meta.total}</span>
+                {' kayıt gösteriliyor'}
+              </p>
+            </div>
+            <div>
+              <nav className="isolate inline-flex -space-x-px rounded-md shadow-sm" aria-label="Pagination">
                 <button
-                  key={page}
-                  onClick={() => setCurrentPage(page)}
-                  className={`relative inline-flex items-center px-4 py-2 text-sm font-semibold ${
-                    page === currentPage
-                      ? 'z-10 bg-blue-600 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600'
-                      : 'text-gray-900 dark:text-gray-300 ring-1 ring-inset ring-gray-300 dark:ring-gray-600 hover:bg-gray-50 dark:hover:bg-gray-700'
-                  }`}
+                  onClick={() => setCurrentPage(Math.max(1, currentPage - 1))}
+                  disabled={currentPage === 1}
+                  className="relative inline-flex items-center rounded-l-md px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 disabled:opacity-50"
                 >
-                  {page}
+                  <ChevronLeft className="h-5 w-5" />
                 </button>
-              ))}
-              <button
-                onClick={() => setCurrentPage(Math.min(meta.totalPages, currentPage + 1))}
-                disabled={currentPage === meta.totalPages}
-                className="relative inline-flex items-center rounded-r-md px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 disabled:opacity-50"
-              >
-                <ChevronRight className="h-5 w-5" />
-              </button>
-            </nav>
+                {pageNumbers.map((page) => (
+                  <button
+                    key={page}
+                    onClick={() => setCurrentPage(page)}
+                    className={`relative inline-flex items-center px-4 py-2 text-sm font-semibold ${
+                      page === currentPage
+                        ? 'z-10 bg-blue-600 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600'
+                        : 'text-gray-900 dark:text-gray-300 ring-1 ring-inset ring-gray-300 dark:ring-gray-600 hover:bg-gray-50 dark:hover:bg-gray-700'
+                    }`}
+                  >
+                    {page}
+                  </button>
+                ))}
+                <button
+                  onClick={() => setCurrentPage(Math.min(meta.totalPages, currentPage + 1))}
+                  disabled={currentPage === meta.totalPages}
+                  className="relative inline-flex items-center rounded-r-md px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 disabled:opacity-50"
+                >
+                  <ChevronRight className="h-5 w-5" />
+                </button>
+              </nav>
+            </div>
           </div>
         </div>
-      </div>
+      </>
     );
   };
 
@@ -398,13 +550,18 @@ export default function TablolerPage() {
         {renderPagination()}
       </div>
 
-      {/* Summary */}
+      {/* Summary with column count */}
       {!loading && !error && data.length > 0 && (
         <div className="mt-6 bg-gray-50 dark:bg-gray-700 rounded-lg p-4">
           <p className="text-sm text-gray-600 dark:text-gray-400">
             <strong>{meta.total}</strong> toplam kayıt, 
             <strong> {data.length}</strong> kayıt görüntüleniyor
             (Sayfa <strong>{currentPage}</strong> / <strong>{meta.totalPages}</strong>)
+            {data.length > 0 && (
+              <span className="ml-4">
+                • <strong>{Object.keys(data[0]).length}</strong> sütun görüntüleniyor
+              </span>
+            )}
           </p>
         </div>
       )}

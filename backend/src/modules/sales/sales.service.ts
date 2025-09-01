@@ -70,71 +70,77 @@ export class SalesService {
   }
 
   async findAll(filterDto: SalesFilterDto) {
-    const { page = 1, limit = 50, search, startDate, endDate, status, sortBy = 'saleDate', sortOrder = 'desc' } = filterDto;
+    const { page = 1, limit = 50, search, startDate, endDate, sortBy = 'tarih', sortOrder = 'desc' } = filterDto;
 
     const skip = (page - 1) * limit;
     const take = Math.min(limit, 100); // Max 100 items per page
 
-    // Build where clause
-    const where: Prisma.SaleWhereInput = {};
-
-    if (search) {
-      where.OR = [
-        { customerName: { contains: search, mode: 'insensitive' } },
-        { saleNumber: { contains: search, mode: 'insensitive' } },
-        { customerEmail: { contains: search, mode: 'insensitive' } },
-      ];
-    }
-
-    if (startDate || endDate) {
-      where.saleDate = {};
-      if (startDate) where.saleDate.gte = startDate;
-      if (endDate) where.saleDate.lte = endDate;
-    }
-
-    if (status) {
-      where.status = status;
-    }
-
-    // Build orderBy clause
-    const orderBy: Prisma.SaleOrderByWithRelationInput = {};
-    if (sortBy) {
-      if (sortBy in { saleDate: true, createdAt: true, totalAmount: true, customerName: true, saleNumber: true }) {
-        orderBy[sortBy] = sortOrder;
-      } else {
-        orderBy.saleDate = 'desc';
-      }
-    }
-
     try {
-      // Database-first approach: Always get data from database
-      const [sales, total] = await Promise.all([
-        this.prisma.sale.findMany({
-          where,
-          skip,
-          take,
-          orderBy,
-          include: {
-            saleItems: {
-              include: {
-                inventory: {
-                  select: {
-                    stockCode: true,
-                    stockName: true,
-                    unit: true,
-                  },
-                },
-              },
-            },
-          },
-        }),
-        this.prisma.sale.count({ where }),
+      // Use rawApiData-based view instead of wrong normalized fields
+      const whereClause = [];
+      const params = [];
+      
+      if (search) {
+        whereClause.push(`(musteri_adi ILIKE $${params.length + 1} OR stok_adi ILIKE $${params.length + 2} OR stok_kodu ILIKE $${params.length + 3})`);
+        params.push(`%${search}%`, `%${search}%`, `%${search}%`);
+      }
+
+      if (startDate) {
+        whereClause.push(`tarih >= $${params.length + 1}`);
+        params.push(startDate);
+      }
+
+      if (endDate) {
+        whereClause.push(`tarih <= $${params.length + 1}`);
+        params.push(endDate);
+      }
+
+      const whereSQL = whereClause.length > 0 ? `WHERE ${whereClause.join(' AND ')}` : '';
+      
+      // Valid sort columns
+      const validSortColumns = ['tarih', 'fatura_no', 'satis_tutar', 'musteri_adi', 'stok_adi'];
+      const sortColumn = validSortColumns.includes(sortBy) ? sortBy : 'tarih';
+      const sortDirection = sortOrder === 'asc' ? 'ASC' : 'DESC';
+
+      // Get data from sales_real view which uses rawApiData
+      const salesQuery = `
+        SELECT 
+          id, fatura_no, musteri_adi, musteri_kodu, stok_kodu, stok_adi,
+          satis_tutar, usd_satis, usd_alis, miktar, kategori_1, kategori_2, 
+          kategori_3, marka, temsilci, tarih, doviz, vade,
+          sync_timestamp
+        FROM sales_real 
+        ${whereSQL}
+        ORDER BY ${sortColumn} ${sortDirection}
+        LIMIT $${params.length + 1} OFFSET $${params.length + 2}
+      `;
+      
+      const countQuery = `
+        SELECT COUNT(*) as total FROM sales_real ${whereSQL}
+      `;
+
+      params.push(take, skip);
+
+      const [salesResult, countResult] = await Promise.all([
+        this.prisma.$queryRawUnsafe(salesQuery, ...params),
+        this.prisma.$queryRawUnsafe(countQuery, ...params.slice(0, -2)), // Remove LIMIT/OFFSET params for count
       ]);
 
-      this.logger.log(`Retrieved ${sales.length} sales from database (total: ${total})`);
+      const salesData = salesResult as any[];
+      const countData = countResult as any[];
+      const total = parseInt(countData[0]?.total || '0');
+
+      // Convert BigInt to strings for JSON serialization
+      const serializedData = salesData.map(row => ({
+        ...row,
+        fatura_no: row.fatura_no ? row.fatura_no.toString() : null,
+        id: row.id ? row.id.toString() : null,
+      }));
+
+      this.logger.log(`Retrieved ${salesData.length} sales from sales_real view (total: ${total})`);
 
       return {
-        data: sales,
+        data: serializedData,
         meta: {
           total,
           page,
@@ -143,7 +149,7 @@ export class SalesService {
         },
       };
     } catch (error) {
-      this.logger.error('Error fetching sales from database:', error.message);
+      this.logger.error('Error fetching sales from sales_real view:', error.message);
       throw error;
     }
   }

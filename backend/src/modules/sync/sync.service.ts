@@ -270,6 +270,9 @@ export class SyncService {
                 paymentMethod: item.doviz || 'USD',
                 syncedAt: new Date(),
                 updatedAt: new Date(),
+                // CRITICAL: Store complete raw data to preserve ALL fields
+                rawApiData: item,
+                syncTimestamp: new Date(),
               }
             });
             updated++;
@@ -287,6 +290,9 @@ export class SyncService {
                 status: 'COMPLETED',
                 paymentMethod: item.doviz || 'USD',
                 syncedAt: new Date(),
+                // CRITICAL: Store complete raw data to preserve ALL fields
+                rawApiData: item,
+                syncTimestamp: new Date(),
               }
             });
             created++;
@@ -369,6 +375,9 @@ export class SyncService {
                 paymentMethod: item.aL_DOVIZ || 'USD',
                 syncedAt: new Date(),
                 updatedAt: new Date(),
+                // CRITICAL: Store complete raw data to preserve ALL fields
+                rawApiData: item,
+                syncTimestamp: new Date(),
               }
             });
             updated++;
@@ -386,6 +395,9 @@ export class SyncService {
                 status: 'RECEIVED',
                 paymentMethod: item.aL_DOVIZ || 'USD',
                 syncedAt: new Date(),
+                // CRITICAL: Store complete raw data to preserve ALL fields
+                rawApiData: item,
+                syncTimestamp: new Date(),
               }
             });
             created++;
@@ -462,6 +474,9 @@ export class SyncService {
             quantity: parseInt(item.eldekI_MIKTAR) || 0,
             price: parseFloat(item.soN_ALIS_FIYAT) || 0,
             syncedAt: new Date(),
+            // CRITICAL: Store complete raw data to preserve ALL 48 fields
+            rawApiData: item,
+            syncTimestamp: new Date(),
           };
 
           if (existingInventory) {

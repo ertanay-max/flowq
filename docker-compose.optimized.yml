@@ -1,0 +1,38 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: flowq-postgres
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M
+    environment:
+      POSTGRES_DB: flowq
+      POSTGRES_USER: flowq_user
+      POSTGRES_PASSWORD: flowq_secure_password_123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    command:
+      - "postgres"
+      - "-c"
+      - "shared_buffers=128MB"
+      - "-c"
+      - "max_connections=50"
+
+  redis:
+    image: redis:7-alpine
+    container_name: flowq-redis
+    deploy:
+      resources:
+        limits:
+          cpus: '0.25'
+          memory: 128M
+    ports:
+      - "6379:6379"
+
+volumes:
+  postgres_data:

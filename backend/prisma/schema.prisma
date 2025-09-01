@@ -45,20 +45,23 @@ enum Role {
 }
 
 model Inventory {
-  id         String   @id @default(cuid())
-  stockCode  String   @unique @map("stock_code")
-  stockName  String   @map("stock_name")
-  unit       String?
-  quantity   Float    @default(0)
-  price      Float    @default(0)
-  vatRate    Float    @default(0) @map("vat_rate")
-  barcode    String?
-  category   String?
-  supplier   String?
-  externalId String?  @map("external_id") // For tracking external API records
-  syncedAt   DateTime? @map("synced_at") // Last sync timestamp
-  createdAt  DateTime @default(now()) @map("created_at")
-  updatedAt  DateTime @updatedAt @map("updated_at")
+  id            String   @id @default(cuid())
+  stockCode     String   @unique @map("stock_code")
+  stockName     String   @map("stock_name")
+  unit          String?
+  quantity      Float    @default(0)
+  price         Float    @default(0)
+  vatRate       Float    @default(0) @map("vat_rate")
+  barcode       String?
+  category      String?
+  supplier      String?
+  externalId    String?  @map("external_id") // For tracking external API records
+  syncedAt      DateTime? @map("synced_at") // Last sync timestamp
+  // CRITICAL: Raw API data preservation to avoid 71% data loss
+  rawApiData    Json?    @map("raw_api_data") // Stores complete API response
+  syncTimestamp DateTime? @map("sync_timestamp") // When raw data was synced
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
 
   // Relations
   saleItems     SaleItem[]
@@ -76,6 +79,7 @@ model Inventory {
   @@index([updatedAt])
   @@index([externalId])
   @@index([syncedAt])
+  @@index([syncTimestamp])
 }
 
 model Sale {
@@ -93,6 +97,9 @@ model Sale {
   notes           String?
   externalId      String?  @unique @map("external_id") // For tracking external API records
   syncedAt        DateTime? @map("synced_at") // Last sync timestamp
+  // CRITICAL: Raw API data preservation to avoid data loss
+  rawApiData      Json?    @map("raw_api_data") // Stores complete API response
+  syncTimestamp   DateTime? @map("sync_timestamp") // When raw data was synced
   createdAt       DateTime @default(now()) @map("created_at")
   updatedAt       DateTime @updatedAt @map("updated_at")
 
@@ -107,6 +114,7 @@ model Sale {
   @@index([createdAt])
   @@index([externalId])
   @@index([syncedAt])
+  @@index([syncTimestamp])
 }
 
 model SaleItem {
@@ -143,6 +151,9 @@ model Purchase {
   notes             String?
   externalId        String?  @unique @map("external_id") // For tracking external API records
   syncedAt          DateTime? @map("synced_at") // Last sync timestamp
+  // CRITICAL: Raw API data preservation to avoid data loss
+  rawApiData        Json?    @map("raw_api_data") // Stores complete API response
+  syncTimestamp     DateTime? @map("sync_timestamp") // When raw data was synced
   createdAt         DateTime @default(now()) @map("created_at")
   updatedAt         DateTime @updatedAt @map("updated_at")
 
@@ -157,6 +168,7 @@ model Purchase {
   @@index([createdAt])
   @@index([externalId])
   @@index([syncedAt])
+  @@index([syncTimestamp])
 }
 
 model PurchaseItem {

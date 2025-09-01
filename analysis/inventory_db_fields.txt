@@ -1,0 +1,15 @@
+barcode
+category
+created_at
+external_id
+id
+price
+quantity
+stock_code
+stock_name
+supplier
+synced_at
+unit
+updated_at
+vat_rate
+

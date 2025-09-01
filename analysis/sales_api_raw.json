@@ -1,0 +1,1 @@
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"beginDate":["The value '31.08.2025' is not valid."]},"traceId":"00-316581508bbd16ad24854b3216e5d006-935444cca1bb088f-00"}

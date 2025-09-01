@@ -1,0 +1,2503 @@
+<?xml version="1.0" ?>
+<inventory source="external_api" timestamp="2025-08-31T23:41:07.171950" count="2070">
+  <item>
+    <stoK_KODU>NP120DLI0005</stoK_KODU>
+    <stoK_ADI>D-LINK DWL-6700AP 5GHZ 300 MBPS 2KM PTP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Dlink</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>2</eldekI_MIKTAR>
+    <usD_MALIYET>0.01</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>2009</soN_ALISTAN_GECEN_GUN>
+    <envanter>0.02</envanter>
+    <envanteR_360>0.02</envanteR_360>
+    <envanteR_240>0.02</envanteR_240>
+    <envanteR_120>0.02</envanteR_120>
+    <envanteR_90>0.02</envanteR_90>
+    <envanteR_60>0.02</envanteR_60>
+    <envanteR_45>0.02</envanteR_45>
+    <envanteR_30>0.02</envanteR_30>
+    <soN_ALIS_TARIHI>2020-03-01T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>0.01</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>120.01.3373</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>ART SİSTEM BİLGİSAYAR VE GÜV.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>2</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120HKN0001</stoK_KODU>
+    <stoK_ADI>HIKVISION DS-3WF0FA-2N-O 300MBPS 1KM PTP/PTMP 65 DERECE DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Hikvision</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>33</eldekI_MIKTAR>
+    <usD_MALIYET>25</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>352</soN_ALISTAN_GECEN_GUN>
+    <envanter>825</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>825</envanteR_240>
+    <envanteR_120>825</envanteR_120>
+    <envanteR_90>825</envanteR_90>
+    <envanteR_60>825</envanteR_60>
+    <envanteR_45>825</envanteR_45>
+    <envanteR_30>825</envanteR_30>
+    <soN_ALIS_TARIHI>2024-09-13T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>41.00005597438141</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.2184</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>20</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>174.54225553784</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>4.542255537839978</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>138.25</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>8.25</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>29</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>1</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>5</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>4</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>1</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>16</stoK_ISTANBUL>
+    <stoK_ANKARA>15</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>33</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NK144HKN0001</stoK_KODU>
+    <stoK_ADI>HIKVISION DS-3WF02C-5AC/O 867MBPS 5KM PTP/PTMP 35 DERECE DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Hikvision</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>3</eldekI_MIKTAR>
+    <usD_MALIYET>29</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>352</soN_ALISTAN_GECEN_GUN>
+    <envanter>87</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>87</envanteR_240>
+    <envanteR_120>87</envanteR_120>
+    <envanteR_90>87</envanteR_90>
+    <envanteR_60>87</envanteR_60>
+    <envanteR_45>87</envanteR_45>
+    <envanteR_30>87</envanteR_30>
+    <soN_ALIS_TARIHI>2024-09-13T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>46.999920457458</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.2184</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>20</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>78.5</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0.5</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>71.5</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>6.5</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>211.49997503370452</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>35.4999750337045</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>322</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>28</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>2</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>2</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>6</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>10</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>0</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>3</stoK_GAZIANTEP>
+    <stoK_TOPLAM>3</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120IPC0006</stoK_KODU>
+    <stoK_ADI>IP-COM CPE3 2.4GHZ 500 MT ÖNERİ 2 KAMERA ACCESS POINT DIŞ ORT. PTP</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ip-Com</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>25</eldekI_MIKTAR>
+    <usD_MALIYET>17.499129032258068</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>72</soN_ALISTAN_GECEN_GUN>
+    <envanter>437.4782258064517</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>437.4782258064517</envanteR_60>
+    <envanteR_45>437.4782258064517</envanteR_45>
+    <envanteR_30>437.4782258064517</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-20T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>17.5</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0181</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NASA BİLGİ İŞLEM ÜRÜNLERİ İTH.İHR.VE TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>4</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>1234.2082243308928</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>-48.373560544096236</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>59</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>10.265337013604487</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>-19</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-1.5008709677419318</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>120</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>15.005225806451591</kaR_MEVCUT_AY>
+    <itH_ICS/>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>80</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>3</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>-1</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>6</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>16</stoK_ISTANBUL>
+    <stoK_ANKARA>7</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>25</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120IPC0007</stoK_KODU>
+    <stoK_ADI>IP-COM BS6 BASESTATION M5 5GHZ 300MBPS IP65 DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ip-Com</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>1</eldekI_MIKTAR>
+    <usD_MALIYET>53.865</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>74</soN_ALISTAN_GECEN_GUN>
+    <envanter>53.865</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>53.865</envanteR_60>
+    <envanteR_45>53.865</envanteR_45>
+    <envanteR_30>53.865</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-18T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>53.86500000000001</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0181</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NASA BİLGİ İŞLEM ÜRÜNLERİ İTH.İHR.VE TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>1</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS/>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>1</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>1</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120IPC0010</stoK_KODU>
+    <stoK_ADI>IP-COM CPE5 5GHZ 867MBPS 1KM ÖNERİ 10 KAMERA ACCESS POINT DIŞ ORT. PTP</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ip-Com</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>3</eldekI_MIKTAR>
+    <usD_MALIYET>23.711714285714287</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>72</soN_ALISTAN_GECEN_GUN>
+    <envanter>71.13514285714285</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>71.13514285714285</envanteR_60>
+    <envanteR_45>71.13514285714285</envanteR_45>
+    <envanteR_30>71.13514285714285</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-20T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>23.71</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0181</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NASA BİLGİ İŞLEM ÜRÜNLERİ İTH.İHR.VE TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>224</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>34.31360000000001</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>164.95</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>22.50971428571428</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>29</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>5.288285714285713</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>265.75</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>52.34457142857142</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>8</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>6</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>1</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>9</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>1</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>3</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110IPC0004</stoK_KODU>
+    <stoK_ADI>IP-COM ILBE-5AC 5GHZ 23DBI 11AC 867MBPS 25KM DIS ORTAM PTP ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ip-Com</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>2</eldekI_MIKTAR>
+    <usD_MALIYET>52.90775</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>73</soN_ALISTAN_GECEN_GUN>
+    <envanter>105.8155</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>105.8155</envanteR_60>
+    <envanteR_45>105.8155</envanteR_45>
+    <envanteR_30>105.8155</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-19T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>52.91</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0181</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NASA BİLGİ İŞLEM ÜRÜNLERİ İTH.İHR.VE TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>4</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>384</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>66.5535</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS/>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>6</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>2</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0002</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-EST310 V2 867MBPS 1KM PTP 60 DERECE DIŞ ORTAM 2 LI SET ACCESS POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>247</eldekI_MIKTAR>
+    <usD_MALIYET>90.6093587448221</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>22380.511609971058</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>22380.511609971058</envanteR_60>
+    <envanteR_45>22380.511609971058</envanteR_45>
+    <envanteR_30>22380.511609971058</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>90.42994758820308</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>150</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>4321.991231061679</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>162.2098177826621</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>1344.5</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>78.47956987160347</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>5766</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>159.34044076252047</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>3185.5</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>198.79387696811398</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>46</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>14</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>62</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>33</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>28</stoK_ISTANBUL>
+    <stoK_ANKARA>54</stoK_ANKARA>
+    <stoK_GAZIANTEP>35</stoK_GAZIANTEP>
+    <stoK_TOPLAM>117</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0006</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-EST350 V2 867MBPS 5KM PTP 30 DERECE DIS ORTAM 2 LI SET ACCESS POINT(ADAPTORLU)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>222</eldekI_MIKTAR>
+    <usD_MALIYET>128.43999666126626</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>28513.679258801112</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>28513.679258801112</envanteR_60>
+    <envanteR_45>28513.679258801112</envanteR_45>
+    <envanteR_30>28513.679258801112</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>128.3600015410308</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>150</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>2508.08</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>69.29716077831876</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>1993</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>67.61439539275722</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>3877</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-102.15978483802894</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>2951.0001</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>-3.0398761197235515</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>19</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>15</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>31</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>23</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>20</stoK_ISTANBUL>
+    <stoK_ANKARA>60</stoK_ANKARA>
+    <stoK_GAZIANTEP>24</stoK_GAZIANTEP>
+    <stoK_TOPLAM>104</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0008</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP6262(G) 2.4/5GHZ 2X2 MU-MIMO WIFI6 1775MBPS POE DIŞ ORTAM ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>1</eldekI_MIKTAR>
+    <usD_MALIYET>444.8936886149029</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>31</soN_ALISTAN_GECEN_GUN>
+    <envanter>444.8936886149029</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>444.8936886149029</envanteR_30>
+    <soN_ALIS_TARIHI>2025-07-31T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>132.00000563204378</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>14</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>1554</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>103.08747765266065</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>986</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>12.819997315160663</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>2620.3999999999996</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>175.2890889223454</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>283.5</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>-292.9636886149029</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>11</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>7</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>19</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>2</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>1</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>1</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0010</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP6202(G) 2.4/5GHZ 2X2 MU-MIMO WIFI5 AC1300 POE DIŞ ORTAM ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>44</eldekI_MIKTAR>
+    <usD_MALIYET>108.32758406306094</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>4766.4136987746815</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>4766.4136987746815</envanteR_60>
+    <envanteR_45>4766.4136987746815</envanteR_45>
+    <envanteR_30>4766.4136987746815</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>107.41001301500998</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>897.5</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>48.00032554517006</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>334.96000000000004</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>12.661756325447243</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>351</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>28.334716028632428</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>8</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>3</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>3</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>27</stoK_ISTANBUL>
+    <stoK_ANKARA>10</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>39</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0011</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-EST100-E 2.4GHZ 300MBPS 500 METRE PTP 70 DERECE DIŞ ORTAM 2 LI SET ACCESS POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>200</eldekI_MIKTAR>
+    <usD_MALIYET>36.36693405963684</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>7273.386811927368</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>7273.386811927368</envanteR_60>
+    <envanteR_45>7273.386811927368</envanteR_45>
+    <envanteR_30>7273.386811927368</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>35.800000413831796</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>170</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>5594.2</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>224.19992210711035</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>1686.61</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>111.40997715141904</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>2119.3</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>114.0441430196469</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>1908.1</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>79.57917694825062</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>150</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>44</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>56</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>51</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>115</stoK_ISTANBUL>
+    <stoK_ANKARA>56</stoK_ANKARA>
+    <stoK_GAZIANTEP>29</stoK_GAZIANTEP>
+    <stoK_TOPLAM>200</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0012</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP52-OD 2.4/5GHZ 2X2 MU-MIMO AC1300 DIS ORTAM POE ACCESS POINT(ADAPTORSUZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>61</eldekI_MIKTAR>
+    <usD_MALIYET>59.67000229626912</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>3639.8701400724162</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>3639.8701400724162</envanteR_60>
+    <envanteR_45>3639.8701400724162</envanteR_45>
+    <envanteR_30>3639.8701400724162</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>59.67000165828312</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>40</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>1843.55</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>113.04540202182068</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>263.11</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>23.927925300388367</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>1242.04</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-11.598235812480326</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>1071.04</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>56.649960963425016</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>29</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>4</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>21</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>17</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>45</stoK_ISTANBUL>
+    <stoK_ANKARA>5</stoK_ANKARA>
+    <stoK_GAZIANTEP>11</stoK_GAZIANTEP>
+    <stoK_TOPLAM>61</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0013</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-AIRMETRO460F 1PORT 10/100 5GHZ 867MBPS 9 DERECE AÇI 23DBI PTP/PTMP 15KM MESAFE DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>9</eldekI_MIKTAR>
+    <usD_MALIYET>42.5</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>37</soN_ALISTAN_GECEN_GUN>
+    <envanter>382.5</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>382.5</envanteR_30>
+    <soN_ALIS_TARIHI>2025-07-25T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>42.5</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.03.7693</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>BULUT MARKET BİLİŞİM VE GÜVENLİK SİS.A.Ş</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>5</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>376</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>49.04608503608728</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>138</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>15.392281888532729</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>358</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>18</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>329</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>31.5</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>8</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>3</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>8</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>7</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>1</stoK_ISTANBUL>
+    <stoK_ANKARA>3</stoK_ANKARA>
+    <stoK_GAZIANTEP>5</stoK_GAZIANTEP>
+    <stoK_TOPLAM>9</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120RUJ0014</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-AIRMETRO460G 1PORT GIGABIT 5GHZ 867MBPS 9 DERECE AÇI 23DBI PTP/PTMP 15KM MESAFE DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>2</eldekI_MIKTAR>
+    <usD_MALIYET>57.5</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>37</soN_ALISTAN_GECEN_GUN>
+    <envanter>115</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>115</envanteR_30>
+    <soN_ALIS_TARIHI>2025-07-25T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>57.5</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.03.7693</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>BULUT MARKET BİLİŞİM VE GÜVENLİK SİS.A.Ş</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>740</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>83.41686205217619</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>130</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>15</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>453</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>50.5</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>3</siparis>
+    <saT_ADET_3_AY_ONCE>12</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>2</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>7</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>3</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>3</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>2</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110RUJ0030</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP62-OD 2.4/5GHZ 2X2 MU-MIMO AX3000 WIFI6 DIS ORTAM POE ACCESS POINT(ADAPTORSUZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>4</eldekI_MIKTAR>
+    <usD_MALIYET>120.95998290690588</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>483.8399316276235</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>483.8399316276235</envanteR_60>
+    <envanteR_45>483.8399316276235</envanteR_45>
+    <envanteR_30>483.8399316276235</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>119.61000195978914</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>5</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>232</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-7.219953668574533</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>516</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>33.510051279282365</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>2</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>4</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>0</stoK_ISTANBUL>
+    <stoK_ANKARA>3</stoK_ANKARA>
+    <stoK_GAZIANTEP>1</stoK_GAZIANTEP>
+    <stoK_TOPLAM>4</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120TPL0005</stoK_KODU>
+    <stoK_ADI>TP-LINK CPE610 5GHZ 300MBPS 23DBI 30KM PTP/PTMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>36</eldekI_MIKTAR>
+    <usD_MALIYET>48.39</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>51</soN_ALISTAN_GECEN_GUN>
+    <envanter>1742.04</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>1742.04</envanteR_45>
+    <envanteR_30>1742.04</envanteR_30>
+    <soN_ALIS_TARIHI>2025-07-11T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>48.39</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0015</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>BOĞAZİÇİ BİLGİSAYAR TİC.VE SAN.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>9</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-37</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>361.5930357533137</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>-4.370138849860879</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>458.44606406254337</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0.9920958085751579</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>2566.5</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-92.59682985355705</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>1707.3</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>13.649999999999991</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>8</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>10</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>56</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>35</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>20</stoK_ISTANBUL>
+    <stoK_ANKARA>16</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>36</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120TPL0006</stoK_KODU>
+    <stoK_ADI>TP-LINK OMADA EAP225-OUTDOOR AC1200 1XGBIT RJ45 300MBPS/2.4GGZ/867MBPS/5GHZ ACCESS POINT (ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>8</eldekI_MIKTAR>
+    <usD_MALIYET>55.91</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>19</soN_ALISTAN_GECEN_GUN>
+    <envanter>447.28</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-12T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>55.91</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1811</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>PENTA TEKNOLOJİ ÜRÜNLERİ DAĞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>407.75</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>16.380000000000074</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>1360</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>19.517142857142787</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>172</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>4.269999999999989</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>800</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>17.25999999999997</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>7</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>24</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>3</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>14</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>5</stoK_ISTANBUL>
+    <stoK_ANKARA>1</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>8</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110TPL0032</stoK_KODU>
+    <stoK_ADI>TP-LINK CPE510 5GHZ 300MBPS 13DBI 15KM PTP/PTMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>5</eldekI_MIKTAR>
+    <usD_MALIYET>38.612984084880644</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>45</soN_ALISTAN_GECEN_GUN>
+    <envanter>193.06492042440323</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>193.06492042440323</envanteR_30>
+    <soN_ALIS_TARIHI>2025-07-17T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>38.71</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0015</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>BOĞAZİÇİ BİLGİSAYAR TİC.VE SAN.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>10</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>1199.5</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>1.1515384615384434</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>1159.9</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>26.49164456233415</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>741</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>15.468620689655033</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>580.09</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0.8952387267903461</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>31</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>30</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>19</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>15</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>0</stoK_ISTANBUL>
+    <stoK_ANKARA>1</stoK_ANKARA>
+    <stoK_GAZIANTEP>4</stoK_GAZIANTEP>
+    <stoK_TOPLAM>5</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120UBN0007</stoK_KODU>
+    <stoK_ADI>UBIQUITI PBE-5AC-500 5GHZ 450MBPS 27DBI 25KM PTP/PTPMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>6</eldekI_MIKTAR>
+    <usD_MALIYET>141</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>2</soN_ALISTAN_GECEN_GUN>
+    <envanter>846</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-29T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>141</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>897</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>51</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>6</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>2</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>6</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110UBN0015</stoK_KODU>
+    <stoK_ADI>UBIQUITI LOCO M5 5GHZ 150MBPS 13DBI 5KM 2X2 MIMO PTP/PTMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>12</eldekI_MIKTAR>
+    <usD_MALIYET>59.5</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>4</soN_ALISTAN_GECEN_GUN>
+    <envanter>714</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-27T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>59.49999999999999</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>4</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>323</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>25.335497780843106</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>510.69</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>34.68999999999997</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>130</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>11</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>5</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>8</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>2</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>6</stoK_ISTANBUL>
+    <stoK_ANKARA>4</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>12</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110UBN0016</stoK_KODU>
+    <stoK_ADI>UBIQUITI LOCO M2 2.4GHZ 150MBPS 13DBI 5KM 2X2 MIMO PTP/PTMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>20</eldekI_MIKTAR>
+    <usD_MALIYET>44</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>2</soN_ALISTAN_GECEN_GUN>
+    <envanter>880</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-29T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>44</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>4</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>145.5</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>13.5</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>941.5</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>61.5</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>3</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>20</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>10</stoK_ISTANBUL>
+    <stoK_ANKARA>6</stoK_ANKARA>
+    <stoK_GAZIANTEP>4</stoK_GAZIANTEP>
+    <stoK_TOPLAM>20</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110UBN0018</stoK_KODU>
+    <stoK_ADI>UBIQUITI NSM5 5 GHZ 150MBPS 16DBI 2X2 8KM DIŞ ORTAM PTP ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>9</eldekI_MIKTAR>
+    <usD_MALIYET>76.5</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>174</soN_ALISTAN_GECEN_GUN>
+    <envanter>688.5</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>688.5</envanteR_120>
+    <envanteR_90>688.5</envanteR_90>
+    <envanteR_60>688.5</envanteR_60>
+    <envanteR_45>688.5</envanteR_45>
+    <envanteR_30>688.5</envanteR_30>
+    <soN_ALIS_TARIHI>2025-03-10T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>76.5</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>5</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>324</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>18</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>409.5</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>26.999999999999986</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>4</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>5</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>2</stoK_ANKARA>
+    <stoK_GAZIANTEP>5</stoK_GAZIANTEP>
+    <stoK_TOPLAM>9</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110UBN0023</stoK_KODU>
+    <stoK_ADI>UBIQUITI LBE-M5-23 5GHZ 23DBI 20KM PTP/PTMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>120</eldekI_MIKTAR>
+    <usD_MALIYET>43</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>4</soN_ALISTAN_GECEN_GUN>
+    <envanter>5160</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-27T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>43</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>50</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>3010.25</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>150.25</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>1618.5</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>78.5</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>3739.98311838744</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>299.98311838743996</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>65</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>35</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>80</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>50</stoK_ISTANBUL>
+    <stoK_ANKARA>50</stoK_ANKARA>
+    <stoK_GAZIANTEP>20</stoK_GAZIANTEP>
+    <stoK_TOPLAM>120</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110UBN0028</stoK_KODU>
+    <stoK_ADI>UBIQUITI RP-5AC-GEN2 ROCKET PRISM 5AC 5GHZ 500MBPS PTP/PTMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>2</eldekI_MIKTAR>
+    <usD_MALIYET>214</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>109</soN_ALISTAN_GECEN_GUN>
+    <envanter>428</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>428</envanteR_90>
+    <envanteR_60>428</envanteR_60>
+    <envanteR_45>428</envanteR_45>
+    <envanteR_30>428</envanteR_30>
+    <soN_ALIS_TARIHI>2025-05-14T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>214</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>1</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>230</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>16</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>1</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>1</stoK_ISTANBUL>
+    <stoK_ANKARA>1</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>2</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120UBN0039</stoK_KODU>
+    <stoK_ADI>UBIQUITI PBE-5AC-GEN2 5GHZ 25DBI 450MBPS 25KM PTP/PTMP DIŞ ORTAM ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>6</eldekI_MIKTAR>
+    <usD_MALIYET>104</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>2</soN_ALISTAN_GECEN_GUN>
+    <envanter>624</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-29T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>104</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>684.0151942241256</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>60.015194224125565</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>6</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>2</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>6</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120UBN0042</stoK_KODU>
+    <stoK_ADI>UBIQUITI ISOSTATION IS-M5 15DBI 150MBPS 5GHZ 5 KM PTP 45 DERECE DIŞ ORTAM ACCESS POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>26</eldekI_MIKTAR>
+    <usD_MALIYET>60</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>109</soN_ALISTAN_GECEN_GUN>
+    <envanter>1560</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>1560</envanteR_90>
+    <envanteR_60>1560</envanteR_60>
+    <envanteR_45>1560</envanteR_45>
+    <envanteR_30>1560</envanteR_30>
+    <soN_ALIS_TARIHI>2025-05-14T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>60.00000000000001</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>17</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>110</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-10</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>2</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>6</stoK_ISTANBUL>
+    <stoK_ANKARA>15</stoK_ANKARA>
+    <stoK_GAZIANTEP>5</stoK_GAZIANTEP>
+    <stoK_TOPLAM>26</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP120UBN0048</stoK_KODU>
+    <stoK_ADI>UBIQUITI U7-OUTDOOR 2.4/5/6GHZ WIFI7 802.11BE 6 SPATIAL STREAM 2X2 MU-MIMO 7.3MBPS DIŞ ORTAM ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>1</eldekI_MIKTAR>
+    <usD_MALIYET>191</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>82</soN_ALISTAN_GECEN_GUN>
+    <envanter>191</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>191</envanteR_60>
+    <envanteR_45>191</envanteR_45>
+    <envanteR_30>191</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-10T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>191</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>207</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>16</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>1636.5</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>108.5</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>1</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>8</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>0</stoK_ISTANBUL>
+    <stoK_ANKARA>1</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>1</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP130UBN0001</stoK_KODU>
+    <stoK_ADI>UBIQUITI LTU-LITE 5GHZ 600MBPS 13DBI 3KM PTP/PTMP DIŞ ORTAM ACCESS POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>Dış Ortam (Uzak Mesafe)</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ubiquiti</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>1</eldekI_MIKTAR>
+    <usD_MALIYET>93</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>114</soN_ALISTAN_GECEN_GUN>
+    <envanter>93</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>93</envanteR_90>
+    <envanteR_60>93</envanteR_60>
+    <envanteR_45>93</envanteR_45>
+    <envanteR_30>93</envanteR_30>
+    <soN_ALIS_TARIHI>2025-05-09T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>93</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0007</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>KOYUNCU ELEKT.BİLG.İŞL.SİST.SAN.VE DIŞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>3</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>298.5</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>19.5</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>3</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>1</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>1</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110DLI0015</stoK_KODU>
+    <stoK_ADI>D-LINK DAP-1513/A1A 4 PORT 10/100 300MBPS DUAL BAND ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Dlink</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>17</eldekI_MIKTAR>
+    <usD_MALIYET>27.889999999999997</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>3015</soN_ALISTAN_GECEN_GUN>
+    <envanter>474.12999999999994</envanter>
+    <envanteR_360>474.12999999999994</envanteR_360>
+    <envanteR_240>474.12999999999994</envanteR_240>
+    <envanteR_120>474.12999999999994</envanteR_120>
+    <envanteR_90>474.12999999999994</envanteR_90>
+    <envanteR_60>474.12999999999994</envanteR_60>
+    <envanteR_45>474.12999999999994</envanteR_45>
+    <envanteR_30>474.12999999999994</envanteR_30>
+    <soN_ALIS_TARIHI>2017-05-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>27</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1811</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>PENTA TEKNOLOJİ ÜRÜNLERİ DAĞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>36</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>28</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0.11000000000000298</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ITH</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>1</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>11</stoK_ISTANBUL>
+    <stoK_ANKARA>6</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>17</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110DLI0032</stoK_KODU>
+    <stoK_ADI>D-LINK DWL-8620AP 2 PORT 10/100/1000 AC2600 WAVE2 2533MBPS 4X4 MIMO DUAL BAND ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Dlink</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>1</eldekI_MIKTAR>
+    <usD_MALIYET>255.74999999999997</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>2272</soN_ALISTAN_GECEN_GUN>
+    <envanter>255.74999999999997</envanter>
+    <envanteR_360>255.74999999999997</envanteR_360>
+    <envanteR_240>255.74999999999997</envanteR_240>
+    <envanteR_120>255.74999999999997</envanteR_120>
+    <envanteR_90>255.74999999999997</envanteR_90>
+    <envanteR_60>255.74999999999997</envanteR_60>
+    <envanteR_45>255.74999999999997</envanteR_45>
+    <envanteR_30>255.74999999999997</envanteR_30>
+    <soN_ALIS_TARIHI>2019-06-12T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>255.75</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.2146</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>ARTES BİLGİSAYAR DIŞ TİC.LTD.ŞTİ.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>0</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ITH</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>1</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>1</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110DLI0033</stoK_KODU>
+    <stoK_ADI>D-LINK DWL-8620APE 2 PORT GIGABIT 2.4/5GHZ AC2600 WAVE2 4X4 MU-MIMO TAVAN TİPİ ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Dlink</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>2</eldekI_MIKTAR>
+    <usD_MALIYET>257</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>2272</soN_ALISTAN_GECEN_GUN>
+    <envanter>514</envanter>
+    <envanteR_360>514</envanteR_360>
+    <envanteR_240>514</envanteR_240>
+    <envanteR_120>514</envanteR_120>
+    <envanteR_90>514</envanteR_90>
+    <envanteR_60>514</envanteR_60>
+    <envanteR_45>514</envanteR_45>
+    <envanteR_30>514</envanteR_30>
+    <soN_ALIS_TARIHI>2019-06-12T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>257</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.2146</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>ARTES BİLGİSAYAR DIŞ TİC.LTD.ŞTİ.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>2</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>0</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>0</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS>ITH</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>0</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>2</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110HEW0019</stoK_KODU>
+    <stoK_ADI>HPE ARUBA ION R4W02A AP22 (RW) WIFI 6 ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Hp</marka>
+    <uruN_SORUMLUSU>EKREM</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>4</eldekI_MIKTAR>
+    <usD_MALIYET>94.14120370370371</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>13</soN_ALISTAN_GECEN_GUN>
+    <envanter>376.56481481481484</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-18T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>93</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.4590</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NETEKS TEKNOLOJİ ÜRÜNLERİ A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>10</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-45</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>1328</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>-30</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>1454</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>10.111111111111214</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>586</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>8.444444444444485</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>2969</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>-81.99074074074093</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>14</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>15</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>6</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>32</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>0</stoK_ISTANBUL>
+    <stoK_ANKARA>1</stoK_ANKARA>
+    <stoK_GAZIANTEP>3</stoK_GAZIANTEP>
+    <stoK_TOPLAM>4</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110HEW0024</stoK_KODU>
+    <stoK_ADI>HPE ARUBA R9B28A ION AP25 (RW) 4X4 Wİ-Fİ İÇ ORTAM TAVAN TİPİ ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Hp</marka>
+    <uruN_SORUMLUSU>EKREM</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>5</eldekI_MIKTAR>
+    <usD_MALIYET>157.35714285714286</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>25</soN_ALISTAN_GECEN_GUN>
+    <envanter>786.7857142857143</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-06T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>155</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0021</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>5</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-30</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>162</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>489</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>3</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>666</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-89.42857142857139</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>495</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>22.928571428571416</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>1</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>3</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>4</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>3</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>2</stoK_ISTANBUL>
+    <stoK_ANKARA>2</stoK_ANKARA>
+    <stoK_GAZIANTEP>1</stoK_GAZIANTEP>
+    <stoK_TOPLAM>5</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110HEW0029</stoK_KODU>
+    <stoK_ADI>HPE ARUBA S1T09A ION AP21 (RW) WI-FI İÇ ORTAM TAVAN TİPİ ACCESS POINT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Hp</marka>
+    <uruN_SORUMLUSU>EKREM</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>9</eldekI_MIKTAR>
+    <usD_MALIYET>71</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>97</soN_ALISTAN_GECEN_GUN>
+    <envanter>639</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>639</envanteR_90>
+    <envanteR_60>639</envanteR_60>
+    <envanteR_45>639</envanteR_45>
+    <envanteR_30>639</envanteR_30>
+    <soN_ALIS_TARIHI>2025-05-26T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>71</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0021</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>10</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>154</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>12</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>324</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>40</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>2</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>4</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>5</stoK_ISTANBUL>
+    <stoK_ANKARA>3</stoK_ANKARA>
+    <stoK_GAZIANTEP>1</stoK_GAZIANTEP>
+    <stoK_TOPLAM>9</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110IPC0002</stoK_KODU>
+    <stoK_ADI>IP-COM IUAP-AC-LITE 2.4/5GHZ 1167MBPS İÇ ORTAM TAVAN TİPİ ACCES POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ip-Com</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>26</eldekI_MIKTAR>
+    <usD_MALIYET>39.96787037037037</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>20</soN_ALISTAN_GECEN_GUN>
+    <envanter>1039.1646296296296</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-11T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>0.01</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0181</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NASA BİLGİ İŞLEM ÜRÜNLERİ İTH.İHR.VE TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>4</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>2118.5</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>67.83409090909083</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>98</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>9</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>49</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>6.354166666666664</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>2303.8</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>64.59787037037029</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>49</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>2</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>1</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>55</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>4</stoK_ISTANBUL>
+    <stoK_ANKARA>16</stoK_ANKARA>
+    <stoK_GAZIANTEP>6</stoK_GAZIANTEP>
+    <stoK_TOPLAM>26</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110IPC0008</stoK_KODU>
+    <stoK_ADI>IP-COM PRO 6 LR 2.4/5GHZ 802.11AX 3000MBPS 2X2 MIMO WIFI6 TAVAN TİPİ ACCESS POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ip-Com</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>17</eldekI_MIKTAR>
+    <usD_MALIYET>68.41960416666666</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>72</soN_ALISTAN_GECEN_GUN>
+    <envanter>1163.1332708333332</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>1163.1332708333332</envanteR_60>
+    <envanteR_45>1163.1332708333332</envanteR_45>
+    <envanteR_30>1163.1332708333332</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-20T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>68.42</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0181</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NASA BİLGİ İŞLEM ÜRÜNLERİ İTH.İHR.VE TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>5</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>604</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>60.58869145299144</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>158.5</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>20.160791666666682</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>235.5</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>30.241187500000024</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>8</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>2</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>3</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>6</stoK_ISTANBUL>
+    <stoK_ANKARA>8</stoK_ANKARA>
+    <stoK_GAZIANTEP>3</stoK_GAZIANTEP>
+    <stoK_TOPLAM>17</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110IPC0009</stoK_KODU>
+    <stoK_ADI>IP-COM PRO 6 LITE 2.4/5GHZ 802.11AX 3000MBPS 2X2 MIMO WIFI6 TAVAN TİPİ ACCESS POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ip-Com</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>10</eldekI_MIKTAR>
+    <usD_MALIYET>60.70333333333333</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>72</soN_ALISTAN_GECEN_GUN>
+    <envanter>607.0333333333333</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>607.0333333333333</envanteR_60>
+    <envanteR_45>607.0333333333333</envanteR_45>
+    <envanteR_30>607.0333333333333</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-20T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>60.7</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0181</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>NASA BİLGİ İŞLEM ÜRÜNLERİ İTH.İHR.VE TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>5</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-90</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>0</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>264</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>21.186666666666667</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>72</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>11.296666666666667</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>0</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>4</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>1</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>1</stoK_ISTANBUL>
+    <stoK_ANKARA>4</stoK_ANKARA>
+    <stoK_GAZIANTEP>5</stoK_GAZIANTEP>
+    <stoK_TOPLAM>10</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110RUJ0002</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP2200(E) 2 PORT GIGABIT AC1300 2.4/5GHZ 2X2 İÇ ORTAM POE ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>109</eldekI_MIKTAR>
+    <usD_MALIYET>62.99000122234445</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>10</soN_ALISTAN_GECEN_GUN>
+    <envanter>6865.910133235546</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-21T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>62.99000122234446</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>50</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>10883.21</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>743.4552020496801</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>4323.76</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>483.33464849844194</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>11229.85798</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>643.2474881610513</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>7630.050000000001</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>262.9861407141233</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>5</siparis>
+    <saT_ADET_3_AY_ONCE>161</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>61</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>168</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>117</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>5</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>5</sipariS_TOPLAM>
+    <stoK_ISTANBUL>60</stoK_ISTANBUL>
+    <stoK_ANKARA>47</stoK_ANKARA>
+    <stoK_GAZIANTEP>2</stoK_GAZIANTEP>
+    <stoK_TOPLAM>109</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110RUJ0003</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP2200(F) 2 PORT 10/100 AC1300 2.4/5GHZ 2X2 İÇ ORTAM POE ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>125</eldekI_MIKTAR>
+    <usD_MALIYET>44.426778769456035</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>12</soN_ALISTAN_GECEN_GUN>
+    <envanter>5553.347346182004</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-19T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>43.76000277373276</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>50</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>5332.099999999999</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>255.93340815364817</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>4434.35</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>320.90487689394945</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>3365.68</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>127.43938076487748</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>5560.84</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>383.2949718114974</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>116</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>94</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>74</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>118</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>68</stoK_ISTANBUL>
+    <stoK_ANKARA>29</stoK_ANKARA>
+    <stoK_GAZIANTEP>28</stoK_GAZIANTEP>
+    <stoK_TOPLAM>125</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110RUJ0006</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP2260(G) 2 PORT GIGABIT 2.4/5GHZ 1775MBPS 2X2 MIMO WIFI6 POE ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>279</eldekI_MIKTAR>
+    <usD_MALIYET>87.93906214016616</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>24534.998337106357</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>24534.998337106357</envanteR_60>
+    <envanteR_45>24534.998337106357</envanteR_45>
+    <envanteR_30>24534.998337106357</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>86.42000029584395</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>355</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>11308.76</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>442.8581999643021</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>4520</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>199.49193041443954</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>14455.9</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>530.7539089027143</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>5435.3</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>235.94926843264685</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>127</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>50</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>161</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>60</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>101</stoK_ISTANBUL>
+    <stoK_ANKARA>95</stoK_ANKARA>
+    <stoK_GAZIANTEP>83</stoK_GAZIANTEP>
+    <stoK_TOPLAM>279</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110RUJ0022</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-EW300R 2.4GHZ 300MBPS 2X2 PRİZ TİPİ ACCESS POİNT</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>82</eldekI_MIKTAR>
+    <usD_MALIYET>14.746341390915566</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>1209.1999940550763</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>1209.1999940550763</envanteR_60>
+    <envanteR_45>1209.1999940550763</envanteR_45>
+    <envanteR_30>1209.1999940550763</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>14.58999977615462</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>55</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>97.5</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>9.959980085707322</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>113.75</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>11.619976766658542</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>197.96</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>22.845054938394966</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>129.75</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>12.990001513247286</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>6</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>7</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>12</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>8</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>58</stoK_ISTANBUL>
+    <stoK_ANKARA>13</stoK_ANKARA>
+    <stoK_GAZIANTEP>11</stoK_GAZIANTEP>
+    <stoK_TOPLAM>82</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110RUJ0028</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP2266 1 PORT GIGABIT 2.4/5GHZ AX3000 2X2 MIMO WIFI6 POE ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>409</eldekI_MIKTAR>
+    <usD_MALIYET>87.50300355882355</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>35788.728455558834</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>35788.728455558834</envanteR_60>
+    <envanteR_45>35788.728455558834</envanteR_45>
+    <envanteR_30>35788.728455558834</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>86.42000040200804</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>300</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>3386</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>188.73599910342273</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>5977</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>130.51237966946428</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>3482</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>213.88647243736983</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>5626</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>264.62886400198084</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>38</siparis>
+    <saT_ADET_3_AY_ONCE>37</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>68</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>38</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>62</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>38</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>38</sipariS_TOPLAM>
+    <stoK_ISTANBUL>236</stoK_ISTANBUL>
+    <stoK_ANKARA>124</stoK_ANKARA>
+    <stoK_GAZIANTEP>49</stoK_GAZIANTEP>
+    <stoK_TOPLAM>409</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110RUJ0029</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP72PRO 1X1GB/1X2.5GB PORT 2.4/5GHZ AX5000 3X3 MIMO WIFI7 POE ACCESS POINT(ADAPTÖRSÖZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>67</eldekI_MIKTAR>
+    <usD_MALIYET>135.6070490951383</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>62</soN_ALISTAN_GECEN_GUN>
+    <envanter>9085.672289374266</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>9085.672289374266</envanteR_60>
+    <envanteR_45>9085.672289374266</envanteR_45>
+    <envanteR_30>9085.672289374266</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-30T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>130.16999914573296</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1970</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>TESAN İLETİŞİM A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>70</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-120</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>432</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>41.60705909382918</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>432</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>41.60705909382918</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>2414</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>201.14160120551557</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>2866.5</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>85.86858894442105</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>3</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>3</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>17</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>21</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>39</stoK_ISTANBUL>
+    <stoK_ANKARA>20</stoK_ANKARA>
+    <stoK_GAZIANTEP>3</stoK_GAZIANTEP>
+    <stoK_TOPLAM>62</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NS106RUJ0013</stoK_KODU>
+    <stoK_ADI>RUIJIE REYEE RG-RAP2260(E) 2 PORT 2.4/5GHZ 3200MBPS 4X4 MIMO WIFI6 POE ACCESS POINT(ADAPTÖRSÜZ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Ruijie</marka>
+    <uruN_SORUMLUSU>SONER</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>23</eldekI_MIKTAR>
+    <usD_MALIYET>125</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>89</soN_ALISTAN_GECEN_GUN>
+    <envanter>2875</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>2875</envanteR_60>
+    <envanteR_45>2875</envanteR_45>
+    <envanteR_30>2875</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-03T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>125.11982631872652</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.06.1504</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>AKTÜEL SİSTEM VE BİLGİ TEKNOLOJİLERİ SAN.TİC.LTD.ŞTİ.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>20</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>1993</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>-170.9627082254048</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>835</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>74.35128512798329</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>1535</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-62.83761709327763</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>4460</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>626.2974297440335</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>15</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>5</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>10</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>29</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>0</stoK_ISTANBUL>
+    <stoK_ANKARA>3</stoK_ANKARA>
+    <stoK_GAZIANTEP>20</stoK_GAZIANTEP>
+    <stoK_TOPLAM>23</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP130TPL0003</stoK_KODU>
+    <stoK_ADI>TP-LINK ARCHER C80 AC1900 1300MBPS MU-MIMO İÇ ORTAM KABLOSUZ WIFI ROUTER</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>1</eldekI_MIKTAR>
+    <usD_MALIYET>33.33</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>157</soN_ALISTAN_GECEN_GUN>
+    <envanter>33.33</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>33.33</envanteR_120>
+    <envanteR_90>33.33</envanteR_90>
+    <envanteR_60>33.33</envanteR_60>
+    <envanteR_45>33.33</envanteR_45>
+    <envanteR_30>33.33</envanteR_30>
+    <soN_ALIS_TARIHI>2025-03-27T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>33.33</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1811</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>PENTA TEKNOLOJİ ÜRÜNLERİ DAĞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>7</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>371</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>4.370000000000019</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>33.75</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>0.4200000000000017</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>33.75</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>0.4200000000000017</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>0</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>0</kaR_MEVCUT_AY>
+    <itH_ICS/>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>11</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>1</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>1</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>0</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>0</stoK_ISTANBUL>
+    <stoK_ANKARA>1</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>1</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110TPL0039</stoK_KODU>
+    <stoK_ADI>TP-LINK OMADA EAP110 1 PORT 10/100 2.4GHZ 300MBPS 2X4DBI ANTEN İÇ ORTAM TAVAN TİPİ ACCESS POINT(ADAPTÖRLÜ)</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>26</eldekI_MIKTAR>
+    <usD_MALIYET>23.65998285731078</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>5</soN_ALISTAN_GECEN_GUN>
+    <envanter>615.1595542900802</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-26T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>23.66</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0015</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>BOĞAZİÇİ BİLGİSAYAR TİC.VE SAN.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>10</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>1294.2036392401003</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>13.817008076713254</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>1052.6000000000001</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>11.565729424371185</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>785.3</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>4.521155186763295</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>406.98232409904386</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>4.762823541930587</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>3</siparis>
+    <saT_ADET_3_AY_ONCE>54</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>44</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>33</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>17</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>3</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>32</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>35</sipariS_TOPLAM>
+    <stoK_ISTANBUL>9</stoK_ISTANBUL>
+    <stoK_ANKARA>6</stoK_ANKARA>
+    <stoK_GAZIANTEP>11</stoK_GAZIANTEP>
+    <stoK_TOPLAM>26</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110TPL0045</stoK_KODU>
+    <stoK_ADI>TP-LINK ARCHER MR200 AC750 WIFI DUAL BAND 4G LTE ROUTER</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>76</eldekI_MIKTAR>
+    <usD_MALIYET>53.76322145426217</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>64</soN_ALISTAN_GECEN_GUN>
+    <envanter>4086.004830523925</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>4086.004830523925</envanteR_60>
+    <envanteR_45>4086.004830523925</envanteR_45>
+    <envanteR_30>4086.004830523925</envanteR_30>
+    <soN_ALIS_TARIHI>2025-06-28T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>50.54</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.0015</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>BOĞAZİÇİ BİLGİSAYAR TİC.VE SAN.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>10</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>3156.02</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>-152.89348416289513</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>751</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>-4.764132730014808</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>484.76</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>13.671006911640397</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>324</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>1.433557091475663</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>61</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>14</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>9</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>6</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>44</stoK_ISTANBUL>
+    <stoK_ANKARA>26</stoK_ANKARA>
+    <stoK_GAZIANTEP>6</stoK_GAZIANTEP>
+    <stoK_TOPLAM>76</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110TPL0059</stoK_KODU>
+    <stoK_ADI>TP-LINK ARCHER C50 AC1200 4 PORT DUAL BAND ROUTER</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>14</eldekI_MIKTAR>
+    <usD_MALIYET>22.58</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>19</soN_ALISTAN_GECEN_GUN>
+    <envanter>316.12</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-12T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>22.58</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1811</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>PENTA TEKNOLOJİ ÜRÜNLERİ DAĞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>11</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>0</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>0</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>222.89999999999998</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>-2.900000000000027</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>306.3810052207902</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>-9.738994779209833</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>175.5</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>-5.139999999999997</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>2</siparis>
+    <saT_ADET_3_AY_ONCE>0</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>10</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>14</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>8</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>2</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>2</sipariS_TOPLAM>
+    <stoK_ISTANBUL>8</stoK_ISTANBUL>
+    <stoK_ANKARA>3</stoK_ANKARA>
+    <stoK_GAZIANTEP>3</stoK_GAZIANTEP>
+    <stoK_TOPLAM>14</stoK_TOPLAM>
+  </item>
+  <item>
+    <stoK_KODU>NP110TPL0062</stoK_KODU>
+    <stoK_ADI>TP-LINK TL-WA855RE 300MBPS WIFI MENZIL GENISLETICI</stoK_ADI>
+    <kaT1>Ağ Ürünleri</kaT1>
+    <kaT2>Access Point&amp;Router</kaT2>
+    <kaT3>İç Ortam</kaT3>
+    <kaT4/>
+    <kaT5/>
+    <marka>Tp-Link</marka>
+    <uruN_SORUMLUSU>GULNAZ</uruN_SORUMLUSU>
+    <eldekI_MIKTAR>8</eldekI_MIKTAR>
+    <usD_MALIYET>14.519999999999998</usD_MALIYET>
+    <soN_ALISTAN_GECEN_GUN>3</soN_ALISTAN_GECEN_GUN>
+    <envanter>116.15999999999998</envanter>
+    <envanteR_360>0</envanteR_360>
+    <envanteR_240>0</envanteR_240>
+    <envanteR_120>0</envanteR_120>
+    <envanteR_90>0</envanteR_90>
+    <envanteR_60>0</envanteR_60>
+    <envanteR_45>0</envanteR_45>
+    <envanteR_30>0</envanteR_30>
+    <soN_ALIS_TARIHI>2025-08-28T00:00:00</soN_ALIS_TARIHI>
+    <soN_ALIS_FIYAT>14.52</soN_ALIS_FIYAT>
+    <soN_ALIS_CARI_KODU>320.01.1811</soN_ALIS_CARI_KODU>
+    <soN_ALIS_CARI>PENTA TEKNOLOJİ ÜRÜNLERİ DAĞ.TİC.A.Ş.</soN_ALIS_CARI>
+    <soN_ALIS_MIKTAR>10</soN_ALIS_MIKTAR>
+    <soN_ALIS_VADE>-60</soN_ALIS_VADE>
+    <cirO_3_AY_ONCE>222.17999999999998</cirO_3_AY_ONCE>
+    <kaR_3_AY_ONCE>4.380000000000008</kaR_3_AY_ONCE>
+    <cirO_2_AY_ONCE>570.74</cirO_2_AY_ONCE>
+    <kaR_2_AY_ONCE>18.98000000000001</kaR_2_AY_ONCE>
+    <cirO_1_AY_ONCE>152.81000248116794</cirO_1_AY_ONCE>
+    <kaR_1_AY_ONCE>7.6100024811679425</kaR_1_AY_ONCE>
+    <cirO_MEVCUT_AY>336.11</cirO_MEVCUT_AY>
+    <kaR_MEVCUT_AY>16.670000000000016</kaR_MEVCUT_AY>
+    <itH_ICS>ICS</itH_ICS>
+    <siparis>0</siparis>
+    <saT_ADET_3_AY_ONCE>15</saT_ADET_3_AY_ONCE>
+    <saT_ADET_2_AY_ONCE>38</saT_ADET_2_AY_ONCE>
+    <saT_ADET_1_AY_ONCE>10</saT_ADET_1_AY_ONCE>
+    <saT_ADET_MEVCUT_AY>22</saT_ADET_MEVCUT_AY>
+    <sipariS_ISTANBUL>0</sipariS_ISTANBUL>
+    <sipariS_ANKARA>0</sipariS_ANKARA>
+    <sipariS_GAZIANTEP>0</sipariS_GAZIANTEP>
+    <sipariS_TOPLAM>0</sipariS_TOPLAM>
+    <stoK_ISTANBUL>8</stoK_ISTANBUL>
+    <stoK_ANKARA>0</stoK_ANKARA>
+    <stoK_GAZIANTEP>0</stoK_GAZIANTEP>
+    <stoK_TOPLAM>8</stoK_TOPLAM>
+  </item>
+</inventory>

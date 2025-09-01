@@ -39,13 +39,14 @@ docker-volumes/
 
 # Session tracking (keep structure, not content)
 .flowq-continuity/sessions/session-*.md
-.flowq-continuity/backups/*.tar.gz
-.flowq-continuity/backups/*.sql
+.flowq-continuity/backups/
+*.log
+*.tmp
 
 # Keep continuity structure
 !.flowq-continuity/
 !.flowq-continuity/sessions/.gitkeep
-!.flowq-continuity/state.json.example
+!.flowq-continuity/state.json
 
 # Testing
 coverage/
@@ -54,4 +55,7 @@ coverage/
 # Temporary files
 tmp/
 temp/
-*.tmp
+exports/*.xml
+exports/*.json
+scripts/*.py
+scripts/*.sh

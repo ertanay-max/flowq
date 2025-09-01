@@ -1,5 +1,5 @@
 import React from 'react'
-import { BarChart3, Package, FileText, Settings, Home, TrendingUp, Users, ShoppingCart, Truck, Database } from 'lucide-react'
+import { FileText, Settings, Home, TrendingUp, Database } from 'lucide-react'
 import ProtectedRoute from '../../../src/components/ProtectedRoute'
 import DashboardHeader from '../../../src/components/DashboardHeader'
 
@@ -19,9 +19,9 @@ export default function DashboardLayout({ children, params: { locale } }: Dashbo
       current: true 
     },
     { 
-      name: locale === 'tr' ? 'Envanter' : 'Inventory', 
-      href: `/${locale}/inventory`, 
-      icon: Package, 
+      name: locale === 'tr' ? 'Tablolar' : 'Tables', 
+      href: `/${locale}/tablolar`, 
+      icon: Database, 
       current: false 
     },
     { 
@@ -31,26 +31,8 @@ export default function DashboardLayout({ children, params: { locale } }: Dashbo
       current: false 
     },
     { 
-      name: locale === 'tr' ? 'Analitik' : 'Analytics', 
-      href: '#', 
-      icon: BarChart3, 
-      current: false 
-    },
-    { 
-      name: locale === 'tr' ? 'Satışlar' : 'Sales', 
-      href: `/${locale}/sales`, 
-      icon: ShoppingCart, 
-      current: false 
-    },
-    { 
-      name: locale === 'tr' ? 'Alışlar' : 'Purchases', 
-      href: `/${locale}/purchases`, 
-      icon: Truck, 
-      current: false 
-    },
-    { 
-      name: locale === 'tr' ? 'Tablolar' : 'Tables', 
-      href: `/${locale}/tablolar`, 
+      name: locale === 'tr' ? 'Ham Veri' : 'Raw Data', 
+      href: `/${locale}/raw-data`, 
       icon: Database, 
       current: false 
     },
