@@ -1,26 +1,23 @@
 {
-  "phase": "Production-DataExport", 
-  "session": 40,
-  "status": "partial_success",
-  "externalApiExport": "inventory_complete_sales_purchases_timeout",
-  "credentials": "saved_to_env",
-  "exportPath": "~/Desktop/flowq/exports/api-quick/",
-  "results": {
-    "inventory": "success_10_records_48_columns_21KB",
-    "sales": "timeout_api_too_slow",
-    "purchases": "timeout_api_too_slow"
+  "phase": "Production-v2.0",
+  "session": 50,
+  "version": "2.0-raw-data-complete",
+  "achievements": {
+    "fieldVisibility": "400% increase",
+    "totalFields": 132,
+    "dataLoss": "0%",
+    "rawDataAccess": "complete",
+    "salesFields": 44,
+    "purchasesFields": 34,
+    "inventoryFields": 54,
+    "rawEndpoints": "/api/v1/raw-data/*"
   },
-  "api_status": {
-    "base_url": "http://10.12.15.4:8098",
-    "auth": "basic_auth_working",
-    "inventory_endpoint": "fast_responsive",
-    "sales_purchases_endpoints": "slow_timeout_issues"
+  "github": {
+    "pushed": false,
+    "tag": "v2.0-raw-data-complete",
+    "branch": "main",
+    "commit": "02b9f0f",
+    "releaseBranch": "release/v2.0"
   },
-  "recommendations": [
-    "use_inventory_data_available",
-    "consider_backend_sync_for_sales_purchases",
-    "try_shorter_date_ranges_for_large_datasets"
-  ],
-  "timestamp": "2025-09-01T00:08:22+03:00",
-  "session_end": "Mon Sep  1 00:08:22 +03 2025"
+  "timestamp": "2025-09-01T06:12:32.000Z"
 }
